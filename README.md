@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi there, I'm CindyForest 🍃
 
-<!--
-**CindyForest/CindyForest** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend engineer · Optimizing for simplicity
 
-Here are some ideas to get you started:
+> Hi all! Exploring Scala. Mostly Haskell. Enjoys bouldering. Native Greek, fluent Latvian.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** `PHP` · `SQL` · `Go` · `Dart` · `Bash` · `Python & SQL`
+
+### These days
+
+- 📚 Learning TypeScript and Lua
+- 🔨 Building a self-hosted dashboard
+- 🧪 Exploring self-hosting
+
+### Random fact
+
+- ⚡ My first program was a calculator in BASIC.
+
+### Quick intro
+
+- 💬 Ask me about clean code
+- 🔭 Currently building a parser for an obscure format
+- 🎯 Interested in debugging and open source
+
+_Always happy to talk shop._
